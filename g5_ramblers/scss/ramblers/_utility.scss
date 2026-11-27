@@ -34,10 +34,10 @@
 		background: $accent-color-1;
 		color: $utility-text-color;
 		&:hover {
-			background: lighten($accent-color-1, 5%);
+			background: lighten($accent-color-2, 5%);
 		}
 		&:active {
-			background: darken($accent-color-1, 5%);
+			background: darken($accent-color-2, 5%);
 		}
 	}
 
