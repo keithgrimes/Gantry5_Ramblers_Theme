@@ -1,6 +1,8 @@
 name: Create a Release for the g5_ramblers Joomla Template
 run-name: ${{ github.actor }} is creating a release 🚀
-on: push
+on: [push, workflow_dispatch]
+  branches:
+    - main
 jobs:
   Create-Release:
     runs-on: ubuntu-latest
