@@ -9,7 +9,7 @@ form:
       type: input.colorpicker
       label: Hyperlinks (Accent 1)
       default: "#439a86"
-#    color-2:
-#      type: input.colorpicker
-#      label: Accent Color 2
-#      default: "#8f4dae"
+    color-2:
+      type: input.colorpicker
+      label: Accent Color 2
+      default: "#8f4dae"
