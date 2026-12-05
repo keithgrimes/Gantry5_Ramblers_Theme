@@ -137,6 +137,17 @@
     }
 }
 
+// Override the nucleus settings
+#g-navigation.g-flushed {
+    .g-container {
+            width: 95%;
+            margin: 0.625rem;
+            padding: 0.938rem;
+            padding-bottom: 0;
+    }
+}
+
+
 .g-main-nav {
     .g-standard {
         .g-dropdown {
