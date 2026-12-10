@@ -8,15 +8,16 @@
 
 .moduletable {
     h2.g-title, h3.g-title {
-//    font-size:140%;
-    text-transform: none;
-    text-shadow: none;
-    line-height: 25px;
-    margin-bottom: 10px;
-    -webkit-box-shadow: 0 1px 0 #ffffff;
-    box-shadow: 0 1px 0 #ffffff;
-    font-weight: bolder;
-    }
+        text-transform: none;
+        text-shadow: none;
+        line-height: 25px;
+        margin-bottom: 10px;
+        -webkit-box-shadow: 0 1px 0 #ffffff;
+        box-shadow: 0 1px 0 #ffffff;
+        font-weight: bolder;
+        }
+    //border-width: 2px;
+    //border-style: solid;
 }
 
 div.mod-custom {
